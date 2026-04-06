@@ -1,0 +1,27 @@
+{
+  "expo": {
+    "name": "Obsidian Tasks",
+    "slug": "obsidian-tasks",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "backgroundColor": "#0F0F13",
+    "android": {
+      "package": "com.personal.obsidiantasks",
+      "adaptiveIcon": {
+        "backgroundColor": "#0F0F13"
+      },
+      "permissions": [
+        "android.permission.READ_EXTERNAL_STORAGE",
+        "android.permission.WRITE_EXTERNAL_STORAGE"
+      ]
+    },
+    "plugins": [
+      "expo-document-picker"
+    ],
+    "extra": {
+      "eas": {
+        "projectId": "90db6db2-f81d-4ab6-8762-fba150da46be"
+      }
+    }
+  }
+}
